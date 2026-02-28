@@ -1,0 +1,6 @@
+{
+  "project_slug": "project-slug",
+  "description": "Project description.",
+  "author": "Your Name",
+  "__module_name": "{{ cookiecutter.project_slug.replace('-', '_') }}"
+}
