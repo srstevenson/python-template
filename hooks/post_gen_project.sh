@@ -4,4 +4,4 @@ set -euo pipefail
 
 git init
 uv add --dev coverage pytest ruff ty
-just fmt lint test
+make fmt lint test
